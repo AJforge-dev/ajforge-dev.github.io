@@ -70,9 +70,10 @@ body.cursor-hover #cur-r { width: 52px; height: 52px; border-color: var(--cyan);
 /* NAV */
 .nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 200;
-  background: rgba(255,255,255,0.88);
+  background: rgba(255,255,255,0.96);
   backdrop-filter: blur(24px);
   border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 12px rgba(15,23,42,0.04);
   height: 68px;
 }
 .nav-inner {
@@ -132,8 +133,8 @@ body.cursor-hover #cur-r { width: 52px; height: 52px; border-color: var(--cyan);
 }
 .btn::after { content: ''; position: absolute; inset: 0; background: rgba(255,255,255,0.1); transform: translateX(-110%); transition: transform 0.35s var(--ease); }
 .btn:hover::after { transform: translateX(0); }
-.btn-solid { background: var(--cyan); color: var(--bg); }
-.btn-solid:hover { box-shadow: 0 0 28px var(--cyan-glow); }
+.btn-solid { background: var(--text); color: #ffffff; }
+.btn-solid:hover { box-shadow: 0 6px 20px rgba(15,23,42,0.18); }
 .btn-outline { background: transparent; color: var(--cyan); border: 1px solid var(--border-md); }
 .btn-outline:hover { background: var(--cyan-dim); border-color: var(--border-hi); }
 
@@ -145,7 +146,7 @@ body.cursor-hover #cur-r { width: 52px; height: 52px; border-color: var(--cyan);
   display: inline-flex; align-items: center; gap: 0.4rem;
   font-family: var(--ff-mono); font-size: 0.72rem; font-weight: 700;
   padding: 0.45rem 0.85rem;
-  background: var(--cyan); color: var(--bg);
+  background: var(--text); color: #ffffff;
   border-radius: var(--r);
   text-decoration: none;
   transition: opacity var(--t), transform var(--t), background var(--t);
