@@ -78,8 +78,8 @@ window.addEventListener('scroll', () => {
 
   // Background opacity on scroll
   nav.style.background = scrollY > 40
-    ? 'rgba(6,10,14,0.97)'
-    : 'rgba(6,10,14,0.88)';
+    ? 'rgba(255,255,255,0.98)'
+    : 'rgba(255,255,255,0.94)';
 
   // Hide nav on scroll down, show on scroll up
   if (scrollY > lastScroll && scrollY > 120) {
@@ -138,7 +138,7 @@ if (navInner && navLinks) {
   drawer.className = 'mobile-drawer';
   drawer.style.cssText = `
     display: none; position: fixed; top: 68px; left: 0; right: 0;
-    background: rgba(6,10,14,0.97); backdrop-filter: blur(24px);
+    background: rgba(255,255,255,0.98); backdrop-filter: blur(24px);
     border-bottom: 1px solid rgba(0,220,255,0.1);
     padding: 1.5rem; flex-direction: column; gap: 0.5rem;
     z-index: 199;
@@ -153,7 +153,7 @@ if (navInner && navLinks) {
       color: #6e8ca8; border-radius: 5px;
       border: 1px solid transparent; transition: all 0.2s;
     `;
-    clone.addEventListener('mouseenter', () => { clone.style.color = '#00dcff'; clone.style.background = 'rgba(0,220,255,0.1)'; });
+    clone.addEventListener('mouseenter', () => { clone.style.color = '#4f46e5'; clone.style.background = 'rgba(79,70,229,0.08)'; });
     clone.addEventListener('mouseleave', () => { clone.style.color = '#6e8ca8'; clone.style.background = 'transparent'; });
     clone.addEventListener('click', () => closeMenu());
     drawer.appendChild(clone);
@@ -163,8 +163,8 @@ if (navInner && navLinks) {
   const drawerResume = document.createElement('div');
   drawerResume.style.cssText = 'display:flex;gap:0.5rem;padding-top:0.75rem;border-top:1px solid rgba(0,220,255,0.12);margin-top:0.5rem;';
   drawerResume.innerHTML = `
-    <a href="resume.pdf" target="_blank" rel="noopener noreferrer" style="flex:1;text-align:center;padding:0.7rem 0.5rem;background:rgba(0,220,255,0.08);border:1px solid rgba(0,220,255,0.3);color:#00dcff;font-family:var(--ff-mono);font-size:0.75rem;border-radius:5px;text-decoration:none;">View Resume</a>
-    <a href="resume.pdf" download="AJAYKUMAR_J_Resume.pdf" style="flex:1;text-align:center;padding:0.7rem 0.5rem;background:#00dcff;color:#060a0e;font-family:var(--ff-mono);font-size:0.75rem;font-weight:700;border-radius:5px;text-decoration:none;">Download CV</a>
+    <a href="resume.pdf" target="_blank" rel="noopener noreferrer" style="flex:1;text-align:center;padding:0.7rem 0.5rem;background:rgba(79,70,229,0.08);border:1px solid rgba(79,70,229,0.3);color:#4f46e5;font-family:var(--ff-mono);font-size:0.75rem;border-radius:5px;text-decoration:none;">View Resume</a>
+    <a href="resume.pdf" download="AJAYKUMAR_J_Resume.pdf" style="flex:1;text-align:center;padding:0.7rem 0.5rem;background:#111827;color:#ffffff;font-family:var(--ff-mono);font-size:0.75rem;font-weight:700;border-radius:5px;text-decoration:none;">Download CV</a>
   `;
   drawer.appendChild(drawerResume);
 
